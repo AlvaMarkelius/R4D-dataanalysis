@@ -1,0 +1,187 @@
+condition,condition2,ID,Gender,Age,Study,Disability,disability_other,disability_long_term_mental_health_condition_eg_depression_eating_disorder_schizophrenia,disability_specific_learning_difference_spld_eg_dyslexia_dyspraxia_adhd,disability_autism,disability_other_long_term_chronic_health_condition_eg_chronic_fatigue_syndromeme_heart_disease_cancer_diabetes,disability_mobility_difficulty,disability_neurological_condition_eg_epilepsy_migraines_cerebral_palsy_tourettes_traumatic_brain_injury_multipl,Data,Info,Soc,Task,Task.1,Und
+AS,i,1,M,25,P,Other;,1,0,0,0,0,0,0,4,4,1,3,,3
+AS,o,1,M,25,P,Other;,1,0,0,0,0,0,0,3,,2,2,,2
+RS,i,1,M,25,P,Other;,1,0,0,0,0,0,0,3,3,3,2,,3
+RS,o,1,M,25,P,Other;,1,0,0,0,0,0,0,3,,2,4,,2
+TS,i,1,M,25,P,Other;,1,0,0,0,0,0,0,5,4,2,2,,
+TS,o,1,M,25,P,Other;,1,0,0,0,0,0,0,5,,2,2,2,
+AS,i,2,M,23,P,Other;,1,0,0,0,0,0,0,2,3,3,3,,4
+AS,o,2,M,23,P,Other;,1,0,0,0,0,0,0,3,,3,3,,4
+RS,i,2,M,23,P,Other;,1,0,0,0,0,0,0,3,3,1,1,,4
+RS,o,2,M,23,P,Other;,1,0,0,0,0,0,0,2,,2,3,,4
+TS,i,2,M,23,P,Other;,1,0,0,0,0,0,0,2,5,3,3,,
+TS,o,2,M,23,P,Other;,1,0,0,0,0,0,0,2,,3,3,3,
+AS,i,3,F,21,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,4,2,1,,3
+AS,o,3,F,21,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,,2,4,,3
+RS,i,3,F,21,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,2,4,4,3,,4
+RS,o,3,F,21,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,,4,3,,4
+TS,i,3,F,21,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,5,1,2,,
+TS,o,3,F,21,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,,5,3,5,
+AS,i,4,M,21,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,2,4,2,,2
+AS,o,4,M,21,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,4,3,,2
+RS,i,4,M,21,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,2,2,2,,3
+RS,o,4,M,21,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,2,2,,2
+TS,i,4,M,21,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,4,1,3,,
+TS,o,4,M,21,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,1,1,1,
+AS,i,5,M,22,U,Autism,0,0,0,1,0,0,0,5,4,4,2,,4
+AS,o,5,M,22,U,Autism,0,0,0,1,0,0,0,4,,4,2,,3
+RS,i,5,M,22,U,Autism,0,0,0,1,0,0,0,5,4,4,2,,4
+RS,o,5,M,22,U,Autism,0,0,0,1,0,0,0,5,,4,2,,3
+TS,i,5,M,22,U,Autism,0,0,0,1,0,0,0,5,5,1,2,,
+TS,o,5,M,22,U,Autism,0,0,0,1,0,0,0,5,,1,4,1,
+AS,i,6,F,22,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,1,0,1,0,0,3,5,2,3,,4
+AS,o,6,F,22,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,1,0,1,0,0,3,,2,2,,3
+RS,i,6,F,22,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,1,0,1,0,0,4,5,2,2,,3
+RS,o,6,F,22,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,1,0,1,0,0,4,,3,3,,4
+TS,i,6,F,22,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,1,0,1,0,0,5,5,1,3,,
+TS,o,6,F,22,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,1,0,1,0,0,3,,1,3,1,
+AS,i,7,F,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,4,2,2,,3
+AS,o,7,F,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,,2,2,,4
+RS,i,7,F,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,4,2,2,,4
+RS,o,7,F,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,,3,2,,4
+TS,i,7,F,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,4,2,3,,
+TS,o,7,F,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,,2,2,2,
+AS,i,8,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,5,2,2,,4
+AS,o,8,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,2,3,,4
+RS,i,8,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,3,4,3,,3
+RS,o,8,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,2,3,,4
+TS,i,8,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,4,1,3,,
+TS,o,8,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,2,,3,3,3,
+AS,i,9,F,21,U,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,4,2,2,,3
+AS,o,9,F,21,U,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,,2,3,,2
+RS,i,9,F,21,U,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,4,2,2,,3
+RS,o,9,F,21,U,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,,4,3,,3
+TS,i,9,F,21,U,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,4,4,2,4,,
+TS,o,9,F,21,U,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,4,,2,3,2,
+AS,i,10,M,26,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism",0,0,1,1,0,0,0,4,5,4,1,,2
+AS,o,10,M,26,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism",0,0,1,1,0,0,0,5,,4,2,,1
+RS,i,10,M,26,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism",0,0,1,1,0,0,0,4,5,5,4,,2
+RS,o,10,M,26,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism",0,0,1,1,0,0,0,4,,4,2,,2
+TS,i,10,M,26,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism",0,0,1,1,0,0,0,5,5,3,1,,
+TS,o,10,M,26,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism",0,0,1,1,0,0,0,4,,5,4,5,
+AS,i,11,F,19,U,Autism,0,0,0,1,0,0,0,5,5,2,1,,4
+AS,o,11,F,19,U,Autism,0,0,0,1,0,0,0,4,,3,2,,4
+RS,i,11,F,19,U,Autism,0,0,0,1,0,0,0,5,4,2,2,,3
+RS,o,11,F,19,U,Autism,0,0,0,1,0,0,0,5,,3,2,,5
+TS,i,11,F,19,U,Autism,0,0,0,1,0,0,0,4,4,2,2,,
+TS,o,11,F,19,U,Autism,0,0,0,1,0,0,0,3,,4,4,4,
+AS,i,12,F,35,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,3,5,4,,1
+AS,o,12,F,35,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,,5,4,,2
+RS,i,12,F,35,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,4,2,1,,4
+RS,o,12,F,35,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,5,,2,2,,4
+TS,i,12,F,35,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,5,2,2,3,,
+TS,o,12,F,35,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,2,,3,4,3,
+AS,i,13,F,23,P,Other,1,0,0,0,0,0,0,4,5,1,2,,4
+AS,o,13,F,23,P,Other,1,0,0,0,0,0,0,5,,2,4,,5
+RS,i,13,F,23,P,Other,1,0,0,0,0,0,0,5,5,3,3,,4
+RS,o,13,F,23,P,Other,1,0,0,0,0,0,0,5,,2,4,,4
+TS,i,13,F,23,P,Other,1,0,0,0,0,0,0,5,5,1,2,,
+TS,o,13,F,23,P,Other,1,0,0,0,0,0,0,5,,1,2,1,
+AS,i,14,N,20,U,Autism,0,0,0,1,0,0,0,3,5,1,1,,3
+AS,o,14,N,20,U,Autism,0,0,0,1,0,0,0,3,,1,1,,4
+RS,i,14,N,20,U,Autism,0,0,0,1,0,0,0,4,5,1,1,,4
+RS,o,14,N,20,U,Autism,0,0,0,1,0,0,0,4,,4,4,,4
+TS,i,14,N,20,U,Autism,0,0,0,1,0,0,0,5,4,4,4,,
+TS,o,14,N,20,U,Autism,0,0,0,1,0,0,0,5,,4,3,4,
+AS,i,15,F,28,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,2,5,2,,2
+AS,o,15,F,28,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,4,4,,1
+RS,i,15,F,28,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,5,2,2,,4
+RS,o,15,F,28,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,2,2,,4
+TS,i,15,F,28,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,4,1,2,,
+TS,o,15,F,28,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,1,1,1,
+AS,i,16,F,25,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,4,5,3,2,,4
+AS,o,16,F,25,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,5,,1,1,,4
+RS,i,16,F,25,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,4,5,1,1,,5
+RS,o,16,F,25,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,4,,2,2,,4
+TS,i,16,F,25,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,1,4,5,,
+TS,o,16,F,25,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,2,,5,4,5,
+AS,i,17,F,23,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,1,0,1,0,0,4,4,1,2,,4
+AS,o,17,F,23,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,1,0,1,0,0,4,,2,3,,3
+RS,i,17,F,23,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,1,0,1,0,0,4,3,1,3,,4
+RS,o,17,F,23,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,1,0,1,0,0,4,,3,2,,3
+TS,i,17,F,23,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,1,0,1,0,0,4,5,2,1,,
+TS,o,17,F,23,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,1,0,1,0,0,4,,3,2,3,
+AS,i,18,F,19,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,4,2,2,,2
+AS,o,18,F,19,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,2,3,,2
+RS,i,18,F,19,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,4,3,2,,2
+RS,o,18,F,19,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,4,4,,2
+TS,i,18,F,19,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,4,1,1,,
+TS,o,18,F,19,U,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,2,4,2,
+AS,i,19,F,29,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,1,1,0,0,0,5,5,1,1,,3
+AS,o,19,F,29,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,1,1,0,0,0,5,,1,1,,4
+RS,i,19,F,29,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,1,1,0,0,0,5,5,3,1,,4
+RS,o,19,F,29,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,1,1,0,0,0,5,,3,1,,3
+TS,i,19,F,29,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,1,1,0,0,0,5,4,1,2,,
+TS,o,19,F,29,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD);Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,1,1,0,0,0,5,,1,1,1,
+AS,i,20,F,26,P,"Neurological condition (e.g. Epilepsy, Migraines, Cerebral Palsy, Tourettes, Traumatic Brain Injury, Multiple Sclerosis, Stroke, Cognitive Impairment);Other",1,0,0,0,0,0,1,4,4,2,3,,4
+AS,o,20,F,26,P,"Neurological condition (e.g. Epilepsy, Migraines, Cerebral Palsy, Tourettes, Traumatic Brain Injury, Multiple Sclerosis, Stroke, Cognitive Impairment);Other",1,0,0,0,0,0,1,4,,4,4,,3
+RS,i,20,F,26,P,"Neurological condition (e.g. Epilepsy, Migraines, Cerebral Palsy, Tourettes, Traumatic Brain Injury, Multiple Sclerosis, Stroke, Cognitive Impairment);Other",1,0,0,0,0,0,1,3,4,3,3,,4
+RS,o,20,F,26,P,"Neurological condition (e.g. Epilepsy, Migraines, Cerebral Palsy, Tourettes, Traumatic Brain Injury, Multiple Sclerosis, Stroke, Cognitive Impairment);Other",1,0,0,0,0,0,1,3,,5,2,,1
+TS,i,20,F,26,P,"Neurological condition (e.g. Epilepsy, Migraines, Cerebral Palsy, Tourettes, Traumatic Brain Injury, Multiple Sclerosis, Stroke, Cognitive Impairment);Other",1,0,0,0,0,0,1,5,5,2,2,,
+TS,o,20,F,26,P,"Neurological condition (e.g. Epilepsy, Migraines, Cerebral Palsy, Tourettes, Traumatic Brain Injury, Multiple Sclerosis, Stroke, Cognitive Impairment);Other",1,0,0,0,0,0,1,3,,2,4,2,
+AS,i,21,M,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,1,1,3,2,,1
+AS,o,21,M,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,1,,1,1,,1
+RS,i,21,M,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,3,4,3,2,,4
+RS,o,21,M,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,2,,3,2,,2
+TS,i,21,M,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,5,5,1,1,,
+TS,o,21,M,24,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,,2,1,2,
+AS,i,22,M,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,5,2,3,,2
+AS,o,22,M,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,1,1,,2
+RS,i,22,M,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,5,4,3,,2
+RS,o,22,M,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,4,3,,4
+TS,i,22,M,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,5,4,2,2,,
+TS,o,22,M,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,3,,4,4,4,
+AS,i,23,M,56,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,4,1,1,,4
+AS,o,23,M,56,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,,1,1,,5
+RS,i,23,M,56,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,4,1,1,,3
+RS,o,23,M,56,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,,1,2,,4
+TS,i,23,M,56,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,1,4,1,1,,
+TS,o,23,M,56,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Mobility difficulty",0,1,0,0,0,1,0,5,,1,1,1,
+AS,i,24,F,26,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,3,2,2,,2
+AS,o,24,F,26,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,,2,2,,1
+RS,i,24,F,26,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,4,2,2,,2
+RS,o,24,F,26,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,,2,2,,2
+TS,i,24,F,26,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,4,2,3,,
+TS,o,24,F,26,P,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,0,0,0,0,4,,3,3,3,
+AS,i,25,M,31,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,3,2,2,,3
+AS,o,25,M,31,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,2,1,,3
+RS,i,25,M,31,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,5,4,1,2,,4
+RS,o,25,M,31,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,1,2,,4
+TS,i,25,M,31,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,5,3,1,3,,
+TS,o,25,M,31,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,5,,1,3,1,
+AS,i,26,F,22,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,4,3,3,,3
+AS,o,26,F,22,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,,4,3,,2
+RS,i,26,F,22,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,4,4,3,,3
+RS,o,26,F,22,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,,4,3,,2
+TS,i,26,F,22,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,4,2,2,,
+TS,o,26,F,22,P,"Autism;Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia)",0,1,0,1,0,0,0,3,,3,3,3,
+AS,i,27,F,22,U,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,0,0,1,0,0,4,4,4,2,,4
+AS,o,27,F,22,U,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,0,0,1,0,0,4,,2,2,,4
+RS,i,27,F,22,U,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,0,0,1,0,0,4,4,2,2,,4
+RS,o,27,F,22,U,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,0,0,1,0,0,4,,2,2,,4
+TS,i,27,F,22,U,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,0,0,1,0,0,4,4,5,5,,
+TS,o,27,F,22,U,"Long term mental health condition (e.g. Depression, Eating Disorder, Schizophrenia);Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,1,0,0,1,0,0,4,,2,2,2,
+AS,i,28,F,27,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,3,4,2,2,,4
+AS,o,28,F,27,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,3,,3,2,,4
+RS,i,28,F,27,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,3,5,2,2,,4
+RS,o,28,F,27,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,3,,2,2,,4
+TS,i,28,F,27,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,3,2,1,2,,
+TS,o,28,F,27,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,3,,2,4,2,
+AS,i,29,F,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,4,3,3,,3
+AS,o,29,F,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,4,3,,2
+RS,i,29,F,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,5,4,3,2,,5
+RS,o,29,F,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,4,3,,4
+TS,i,29,F,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,3,2,2,,
+TS,o,29,F,22,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,4,3,4,
+AS,i,30,F,28,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,4,4,3,2,,3
+AS,o,30,F,28,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,4,,3,2,,3
+RS,i,30,F,28,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,4,4,4,2,,3
+RS,o,30,F,28,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,4,,4,2,,2
+TS,i,30,F,28,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,4,4,1,1,,
+TS,o,30,F,28,P,"Other long term chronic health condition (e.g. Chronic Fatigue Syndrome/ME, Heart disease, Cancer, Diabetes, Asthma, Chronic sleep disorder, Chronic Pain)",0,0,0,0,1,0,0,4,,3,3,3,
+AS,i,31,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,4,2,2,,4
+AS,o,31,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,2,3,,2
+RS,i,31,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,4,2,2,,4
+RS,o,31,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,3,3,,2
+TS,i,31,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,4,1,3,,
+TS,o,31,F,24,P,"Specific learning difference (SpLD e.g. Dyslexia, Dyspraxia, ADHD)",0,0,1,0,0,0,0,4,,1,2,1,
